@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire d'identification</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+<div class="container">
+    <img src="./media/logo_formu_secu.png" alt="Logo" class="logo">
+
+    <h2>Identification</h2>
+
+    <input
+        type="text"
+        id="login"
+        placeholder="Identifiant"
+    >
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Mot de passe"
+    >
+
+    <div class="buttons">
+        <button class="reset" onclick="resetForm()">Reset</button>
+        <button class="submit" onclick="login()">Valider</button>
+        <button class="add" onclick="addAccount()">Ajout compte</button>
+    </div>
+
+    <div id="message" class="message"></div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
